@@ -24,3 +24,4 @@ app.delete('/api/notes/:id', (req, res) => {
 });
 
 app.listen(PORT, () => console.log('Running on ' + PORT));
+module.exports = app;
